@@ -1,0 +1,194 @@
+{
+ "ENSG00000167434": {
+  "query": "ENSG00000167434",
+  "_id": "762",
+  "_version": 3,
+  "name": "carbonic anhydrase 4",
+  "summary": "Carbonic anhydrases (CAs) are a large family of zinc metalloenzymes that catalyze the reversible hydration of carbon dioxide. They participate in a variety of biological processes, including respiration, calcification, acid-base balance, bone resorption, and the formation of aqueous humor, cerebrospinal fluid, saliva, and gastric acid. They show extensive diversity in tissue distribution and in their subcellular localization. This gene encodes a glycosylphosphatidyl-inositol-anchored membrane isozyme expressed on the luminal surfaces of pulmonary (and certain other) capillaries and proximal renal tubules. Its exact function is not known; however, it may have a role in inherited renal abnormalities of bicarbonate transport. [provided by RefSeq, Jul 2008].",
+  "symbol": "CA4",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000277954": {
+  "query": "ENSG00000277954",
+  "_id": "ENSG00000277954",
+  "_version": 1
+ },
+ "ENSG00000165197": {
+  "query": "ENSG00000165197",
+  "_id": "2277",
+  "_version": 2,
+  "name": "vascular endothelial growth factor D",
+  "summary": "The protein encoded by this gene is a member of the platelet-derived growth factor/vascular endothelial growth factor (PDGF/VEGF) family and is active in angiogenesis, lymphangiogenesis, and endothelial cell growth. This secreted protein undergoes a complex proteolytic maturation, generating multiple processed forms which bind and activate VEGFR-2 and VEGFR-3 receptors. This protein is structurally and functionally similar to vascular endothelial growth factor C. Read-through transcription has been observed between this locus and the upstream PIR (GeneID 8544) locus. [provided by RefSeq, Feb 2011].",
+  "symbol": "VEGFD",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000179796": {
+  "query": "ENSG00000179796",
+  "_id": "116135",
+  "_version": 1,
+  "name": "leucine rich repeat containing 3B",
+  "summary": "The protein encoded by this gene is a tumor suppressor, with lowered expression levels found in gastric, renal, colorectal, lung, and breast cancer tissues. The promoter of this gene is frequently hypermethylated in these cancer tissues, although the hypermethylation does not appear to be the cause of the reduced expression of this gene. Several transcript variants encoding the same protein have been found for this gene. [provided by RefSeq, Dec 2015].",
+  "symbol": "LRRC3B",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000189134": {
+  "query": "ENSG00000189134",
+  "_id": "222698",
+  "_version": 1,
+  "name": "NFKB activating protein like",
+  "summary": "Predicted to enable chromatin binding activity. Predicted to be involved in regulation of gene expression. Predicted to be active in nucleus. [provided by Alliance of Genome Resources, Apr 2022]",
+  "symbol": "NKAPL",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000123500": {
+  "query": "ENSG00000123500",
+  "_id": "1300",
+  "_version": 2,
+  "name": "collagen type X alpha 1 chain",
+  "summary": "This gene encodes the alpha chain of type X collagen, a short chain collagen expressed by hypertrophic chondrocytes during endochondral ossification. Unlike type VIII collagen, the other short chain collagen, type X collagen is a homotrimer. Mutations in this gene are associated with Schmid type metaphyseal chondrodysplasia (SMCD) and Japanese type spondylometaphyseal dysplasia (SMD). [provided by RefSeq, Jul 2008].",
+  "symbol": "COL10A1",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000171819": {
+  "query": "ENSG00000171819",
+  "_id": "10218",
+  "_version": 1,
+  "name": "angiopoietin like 7",
+  "summary": "Enables identical protein binding activity. Involved in negative regulation of vasculature development involved in avascular cornea development in camera-type eye and regulation of extracellular matrix organization. Located in extracellular region. [provided by Alliance of Genome Resources, Apr 2022]",
+  "symbol": "ANGPTL7",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000099953": {
+  "query": "ENSG00000099953",
+  "_id": "4320",
+  "_version": 2,
+  "name": "matrix metallopeptidase 11",
+  "summary": "Proteins of the matrix metalloproteinase (MMP) family are involved in the breakdown of extracellular matrix in normal physiological processes, such as embryonic development, reproduction, and tissue remodeling, as well as in disease processes, such as arthritis and metastasis. Most MMP's are secreted as inactive proproteins which are activated when cleaved by extracellular proteinases. However, the enzyme encoded by this gene is activated intracellularly by furin within the constitutive secretory pathway. Also in contrast to other MMP's, this enzyme cleaves alpha 1-proteinase inhibitor but weakly degrades structural proteins of the extracellular matrix. [provided by RefSeq, Jul 2008].",
+  "symbol": "MMP11",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000182492": {
+  "query": "ENSG00000182492",
+  "_id": "633",
+  "_version": 2,
+  "name": "biglycan",
+  "summary": "This gene encodes a member of the small leucine-rich proteoglycan (SLRP) family of proteins. The encoded preproprotein is proteolytically processed to generate the mature protein, which plays a role in bone growth, muscle development and regeneration, and collagen fibril assembly in multiple tissues. This protein may also regulate inflammation and innate immunity. Additionally, the encoded protein may contribute to atherosclerosis and aortic valve stenosis in human patients. This gene and the related gene decorin are thought to be the result of a gene duplication. [provided by RefSeq, Nov 2015].",
+  "symbol": "BGN",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000104415": {
+  "query": "ENSG00000104415",
+  "_id": "8840",
+  "_version": 1,
+  "name": "cellular communication network factor 4",
+  "summary": "This gene encodes a member of the WNT1 inducible signaling pathway (WISP) protein subfamily, which belongs to the connective tissue growth factor (CTGF) family. WNT1 is a member of a family of cysteine-rich, glycosylated signaling proteins that mediate diverse developmental processes. The CTGF family members are characterized by four conserved cysteine-rich domains: insulin-like growth factor-binding domain, von Willebrand factor type C module, thrombospondin domain and C-terminal cystine knot-like domain. This gene may be downstream in the WNT1 signaling pathway that is relevant to malignant transformation. It is expressed at a high level in fibroblast cells, and overexpressed in colon tumors. The encoded protein binds to decorin and biglycan, two members of a family of small leucine-rich proteoglycans present in the extracellular matrix of connective tissue, and possibly prevents the inhibitory activity of decorin and biglycan in tumor cell proliferation. It also attenuates p53-mediated apoptosis in response to DNA damage through activation of the Akt kinase. It is 83% identical to the mouse protein at the amino acid level. Multiple alternatively spliced transcript variants have been identified. [provided by RefSeq, Mar 2011].",
+  "symbol": "CCN4",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000149124": {
+  "query": "ENSG00000149124",
+  "_id": "10249",
+  "_version": 2,
+  "name": "glycine-N-acyltransferase",
+  "summary": "The glycine-N-acyltransferase protein conjugates glycine with acyl-CoA substrates in the mitochondria. The protein is thought to be important in the detoxification of endogenous and xenobiotic acyl-CoA's. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jul 2008].",
+  "symbol": "GLYAT",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000120907": {
+  "query": "ENSG00000120907",
+  "_id": "148",
+  "_version": 2,
+  "name": "adrenoceptor alpha 1A",
+  "summary": "Alpha-1-adrenergic receptors (alpha-1-ARs) are members of the G protein-coupled receptor superfamily. They activate mitogenic responses and regulate growth and proliferation of many cells. There are 3 alpha-1-AR subtypes: alpha-1A, -1B and -1D, all of which signal through the Gq/11 family of G-proteins and different subtypes show different patterns of activation. This gene encodes alpha-1A-adrenergic receptor. Alternative splicing of this gene generates four transcript variants, which encode four different isoforms with distinct C-termini but having similar ligand binding properties. [provided by RefSeq, Jul 2008].",
+  "symbol": "ADRA1A",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000163815": {
+  "query": "ENSG00000163815",
+  "_id": "7123",
+  "_version": 1,
+  "name": "C-type lectin domain family 3 member B",
+  "pathway": {
+   "reactome": [
+    {
+     "id": "R-HSA-109582",
+     "name": "Hemostasis"
+    },
+    {
+     "id": "R-HSA-114608",
+     "name": "Platelet degranulation "
+    },
+    {
+     "id": "R-HSA-76002",
+     "name": "Platelet activation, signaling and aggregation"
+    },
+    {
+     "id": "R-HSA-76005",
+     "name": "Response to elevated platelet cytosolic Ca2+"
+    }
+   ]
+  },
+  "summary": "Enables calcium ion binding activity; heparin binding activity; and kringle domain binding activity. Involved in bone mineralization and cellular response to transforming growth factor beta stimulus. Located in cytoplasm; extracellular space; and granular component. Part of collagen-containing extracellular matrix. Implicated in osteoarthritis. [provided by Alliance of Genome Resources, Apr 2022]",
+  "symbol": "CLEC3B",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000034971": {
+  "query": "ENSG00000034971",
+  "_id": "4653",
+  "_version": 1,
+  "name": "myocilin",
+  "summary": "MYOC encodes the protein myocilin, which is believed to have a role in cytoskeletal function. MYOC is expressed in many occular tissues, including the trabecular meshwork, and was revealed to be the trabecular meshwork glucocorticoid-inducible response protein (TIGR). The trabecular meshwork is a specialized eye tissue essential in regulating intraocular pressure, and mutations in MYOC have been identified as the cause of hereditary juvenile-onset open-angle glaucoma. [provided by RefSeq, Jul 2008].",
+  "symbol": "MYOC",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000170509": {
+  "query": "ENSG00000170509",
+  "_id": "345275",
+  "_version": 1,
+  "name": "hydroxysteroid 17-beta dehydrogenase 13",
+  "pathway": {
+   "reactome": [
+    {
+     "id": "R-HSA-1430728",
+     "name": "Metabolism"
+    },
+    {
+     "id": "R-HSA-556833",
+     "name": "Metabolism of lipids"
+    },
+    {
+     "id": "R-HSA-8964572",
+     "name": "Lipid particle organization"
+    }
+   ]
+  },
+  "summary": "Predicted to enable oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor and steroid dehydrogenase activity. Acts upstream of or within positive regulation of lipid biosynthetic process. Located in lipid droplet. [provided by Alliance of Genome Resources, Apr 2022]",
+  "symbol": "HSD17B13",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000127241": {
+  "query": "ENSG00000127241",
+  "_id": "5648",
+  "_version": 2,
+  "name": "MBL associated serine protease 1",
+  "summary": "This gene encodes a serine protease that functions as a component of the lectin pathway of complement activation. The complement pathway plays an essential role in the innate and adaptive immune response. The encoded protein is synthesized as a zymogen and is activated when it complexes with the pathogen recognition molecules of lectin pathway, the mannose-binding lectin and the ficolins. This protein is not directly involved in complement activation but may play a role as an amplifier of complement activation by cleaving complement C2 or by activating another complement serine protease, MASP-2. The encoded protein is also able to cleave fibrinogen and factor XIII and may may be involved in coagulation. A splice variant of this gene which lacks the serine protease domain functions as an inhibitor of the complement pathway. Alternate splicing results in multiple transcript variants.[provided by RefSeq, Apr 2010].",
+  "symbol": "MASP1",
+  "type_of_gene": "protein-coding"
+ },
+ "ENSG00000227467": {
+  "query": "ENSG00000227467",
+  "_id": "101928555",
+  "_version": 1,
+  "name": "long independently transcribed non-coding RNA 1537",
+  "symbol": "LINC01537",
+  "type_of_gene": "ncRNA"
+ },
+ "ENSG00000267365": {
+  "query": "ENSG00000267365",
+  "_id": "400617",
+  "_version": 1,
+  "name": "KCNJ2 antisense RNA 1",
+  "symbol": "KCNJ2-AS1",
+  "type_of_gene": "ncRNA"
+ }
+}

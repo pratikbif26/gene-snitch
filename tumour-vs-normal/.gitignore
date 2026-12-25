@@ -1,0 +1,15 @@
+# downloaded data and tools
+data/
+gdc-client/
+*.zip
+*.gz
+*.pdf
+*:Zone.Identifier
+# environment, caches, logs, local settings
+.venv/
+__pycache__/
+*.log
+# large or regenerated files
+*.parquet
+results/genes.tsv
+test_data/
