@@ -12,3 +12,15 @@ __pycache__/
 *.parquet
 genes.tsv
 *gene_counts*.tsv
+# kept on this computer only
+lesson.pdf
+*.pdf
+subtype/lessons/
+DECISIONS.md
+.*/
+# links to the first project's folders (see subtype/README.md)
+/data
+/results
+# rerun leftovers
+subtype/results.saved/
+subtype/results/TEST_*

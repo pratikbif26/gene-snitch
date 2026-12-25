@@ -1,0 +1,294 @@
+id	receptor	who	kind	note	gene_value	probability
+T15	er	both	positive missed	1-10% class	0.534246563911438	0.7643115628887113
+T25	er	both	positive missed	1-10% class	0.317910373210907	0.6833153172640849
+T27	er	both	negative called positive		5.324780464172363	0.4014100626547826
+T28	er	many genes only	positive missed		1.9967811107635498	0.6900835591834997
+T34	er	both	negative called positive		7.003827095031738	0.22903736123886445
+T38	er	both	positive missed	1-10% class	0.8662781119346619	0.6660994061814499
+T45	er	both	positive missed		1.0917917490005493	0.7676252745847368
+T49	er	both	negative called positive		6.252021312713623	0.26744493281781834
+T51	er	both	positive missed	1-10% class	0.9658917784690857	0.7697106919295743
+T53	er	both	negative called positive		3.2492945194244385	0.5843830273527406
+T54	er	both	negative called positive		1.9705201387405396	0.5524560664294915
+T61	er	both	positive missed	1-10% class	0.9833207130432129	0.71595939277329
+T64	er	both	positive missed		0.9917039275169373	0.7587349404402529
+T79	er	single gene only	negative called positive		1.9965875148773193	0.6524828064343093
+T86	er	both	negative called positive		3.9320311546325684	0.4869136757754242
+T89	er	both	negative called positive		4.566059589385986	0.4955223419105956
+T93	er	many genes only	negative called positive		1.7571722269058228	0.6084163439217058
+T97	er	single gene only	negative called positive		3.054734230041504	0.6639239273376946
+T164	er	single gene only	positive missed		1.7081019878387451	0.63711077755033
+T208	er	many genes only	positive missed		3.0029940605163574	0.6747319912593478
+T216	er	both	positive missed		1.4313725233078003	0.741278985889904
+T243	er	both	positive missed		1.7162857055664062	0.7409847719278558
+T250	er	single gene only	positive missed		1.8889501094818115	0.6013937791818984
+T300	er	single gene only	negative called positive		2.201669454574585	0.64735479670738
+T310	er	both	positive missed	1-10% class	1.5872482061386108	0.7614936019876551
+T321	er	single gene only	negative called positive		2.4545183181762695	0.6506761470866623
+T325	er	single gene only	negative called positive		2.1359975337982178	0.6978935664186443
+T3	pr	both	positive missed	1-10% class	-2.28139328956604	0.6068701676386585
+T5	pr	single gene only	positive missed	1-10% class	-1.0548992156982422	0.48120764581133235
+T27	pr	both	negative called positive		1.8210835456848145	0.42760075649919077
+T29	pr	both	positive missed		-2.58524227142334	0.5862199837669526
+T34	pr	both	negative called positive		3.2879526615142822	0.2567071266425985
+T41	pr	both	positive missed		-2.0880932807922363	0.6587769465324526
+T43	pr	single gene only	positive missed		-0.9671730995178223	0.5151856622519635
+T49	pr	both	negative called positive		2.683011770248413	0.3039725735201784
+T53	pr	single gene only	negative called positive		-0.3438735604286194	0.6255098466659011
+T60	pr	both	positive missed		-2.604494094848633	0.630199529429079
+T64	pr	both	positive missed		-2.4674484729766846	0.784039502189947
+T69	pr	both	positive missed		-2.9216885566711426	0.8242772809008215
+T83	pr	single gene only	negative called positive		0.520898163318634	0.6325929212734052
+T85	pr	many genes only	positive missed		-0.6955133080482483	0.6165419464433839
+T89	pr	single gene only	negative called positive		-0.37178662419319153	0.5995769380130427
+T94	pr	both	negative called positive		0.6345956921577454	0.3879862090366098
+T96	pr	both	negative called positive		2.2919669151306152	0.30689473142013574
+T98	pr	both	positive missed		-1.3129342794418335	0.5977756125827959
+T106	pr	single gene only	positive missed		-0.9648470878601074	0.5338326206799061
+T110	pr	many genes only	negative called positive		-1.3568508625030518	0.5117701548336884
+T125	pr	single gene only	positive missed	1-10% class	-1.5678229331970215	0.5076765650529228
+T148	pr	both	positive missed		-1.2626073360443115	0.5897327538147903
+T155	pr	many genes only	negative called positive		-1.22330641746521	0.535285930569163
+T180	pr	both	negative called positive		0.08993984758853912	0.4354136890956273
+T181	pr	both	negative called positive		2.815866708755493	0.3379663609509087
+T195	pr	both	positive missed		-1.9572068452835083	0.5781540683190791
+T209	pr	both	negative called positive		-0.18430420756340027	0.44690060359045436
+T212	pr	many genes only	negative called positive		-1.272625207901001	0.5411892374846615
+T222	pr	single gene only	positive missed		-2.0468757152557373	0.5360965425983597
+T231	pr	many genes only	negative called positive		-1.4545822143554688	0.47657040265048534
+T254	pr	single gene only	positive missed		-1.5579332113265991	0.5046089156935524
+T255	pr	many genes only	negative called positive		-2.673732042312622	0.543802331264027
+T265	pr	single gene only	negative called positive		-0.18199694156646729	0.6985961748035726
+T272	pr	both	negative called positive		-0.7959815859794617	0.45724964201881413
+T276	pr	single gene only	positive missed		-1.175951600074768	0.49644168646875036
+T277	pr	single gene only	positive missed	1-10% class	-1.5778536796569824	0.5569248584040554
+T284	pr	both	positive missed		-1.2763206958770752	0.6303553771384982
+T289	pr	many genes only	negative called positive		-1.0466618537902832	0.5540188098326553
+T300	pr	single gene only	negative called positive		-0.8345097899436951	0.6792230831264313
+T301	pr	single gene only	positive missed	1-10% class	-1.7401225566864014	0.4626896375413451
+T309	pr	single gene only	negative called positive		-0.7183878421783447	0.7497505473463058
+T311	pr	both	positive missed	1-10% class	-1.8337894678115845	0.5930115927962191
+T321	pr	single gene only	negative called positive		-0.6155412197113037	0.6565717411362912
+T327	pr	both	negative called positive		1.389568567276001	0.34895961598836645
+T335	pr	single gene only	negative called positive		-0.6997482180595398	0.702704543282708
+T337	pr	many genes only	negative called positive		-1.1276869773864746	0.5626566626270871
+T357	pr	single gene only	positive missed	1-10% class	-1.8121227025985718	0.5151974668119961
+T367	pr	many genes only	negative called positive		-2.035820484161377	0.519398050805001
+T374	pr	many genes only	positive missed		-0.8043336272239685	0.6569625860988354
+T377	pr	both	negative called positive		-0.4987492561340332	0.4849875084667961
+T381	pr	both	positive missed		-2.1529948711395264	0.6161041554535684
+T396	pr	single gene only	positive missed		-1.8951847553253174	0.5580268871628103
+T400	pr	single gene only	positive missed		-1.1925296783447266	0.4982245477386179
+T402	pr	single gene only	positive missed		-1.3020250797271729	0.4885214288114574
+T3	her2	single gene only	positive missed	borderline HER2	6.108880043029785	0.6515313057938263
+T4	her2	single gene only	positive missed		6.723606586456299	0.7481703833988406
+T5	her2	many genes only	negative called positive		6.422370910644531	0.6687897107446578
+T11	her2	many genes only	negative called positive		6.527933597564697	0.6213995872247766
+T21	her2	many genes only	negative called positive		5.564719200134277	0.5722664646017899
+T27	her2	many genes only	negative called positive		6.1128387451171875	0.5843733128717556
+T28	her2	both	positive missed		4.558276176452637	0.5135508355057488
+T30	her2	both	negative called positive	borderline HER2	7.284438133239746	0.6508424473829069
+T47	her2	single gene only	positive missed		6.726522445678711	0.6556205018201976
+T49	her2	both	negative called positive	borderline HER2	8.211495399475098	0.7846936520540727
+T62	her2	many genes only	negative called positive		5.804019927978516	0.616714832704718
+T64	her2	many genes only	negative called positive		5.801224231719971	0.5876650994207521
+T65	her2	single gene only	positive missed	borderline HER2	6.250469207763672	0.6085758933596584
+T66	her2	both	negative called positive		8.080952644348145	0.7636259664310832
+T67	her2	many genes only	negative called positive	borderline HER2	6.4290947914123535	0.6402957028429219
+T68	her2	many genes only	negative called positive		5.8395490646362305	0.5690872208261754
+T70	her2	many genes only	negative called positive		6.377417087554932	0.5958473628921661
+T71	her2	many genes only	negative called positive	borderline HER2	6.43788480758667	0.6292125560400542
+T72	her2	many genes only	negative called positive		5.997739315032959	0.6074197407065025
+T73	her2	many genes only	negative called positive	borderline HER2	6.695114612579346	0.6105760703425672
+T74	her2	many genes only	negative called positive		6.564295768737793	0.6158491155148014
+T75	her2	many genes only	negative called positive		6.244414806365967	0.6209703153985624
+T76	her2	many genes only	negative called positive		6.623044967651367	0.637649967229881
+T77	her2	many genes only	negative called positive		5.814356803894043	0.5748718780377989
+T78	her2	many genes only	negative called positive		5.972095489501953	0.5853830198909319
+T79	her2	many genes only	negative called positive		5.914689064025879	0.6410981062510395
+T80	her2	many genes only	negative called positive	borderline HER2	6.05226993560791	0.5871564263859481
+T81	her2	many genes only	negative called positive		6.241670608520508	0.5957988632628272
+T82	her2	many genes only	negative called positive		6.324742317199707	0.6167062071474689
+T87	her2	many genes only	negative called positive		6.022756576538086	0.6203943184678153
+T89	her2	many genes only	negative called positive	borderline HER2	6.73623514175415	0.646033736286284
+T90	her2	many genes only	negative called positive		6.671838283538818	0.6269926124731412
+T91	her2	many genes only	negative called positive		6.113690376281738	0.587856912983912
+T94	her2	many genes only	negative called positive		6.764005661010742	0.6487913516279243
+T95	her2	many genes only	negative called positive		5.88916015625	0.6010280408007818
+T96	her2	many genes only	negative called positive		5.846431255340576	0.5760514806316792
+T99	her2	many genes only	negative called positive		6.159213066101074	0.5880833177364102
+T100	her2	many genes only	negative called positive		5.973806858062744	0.5834722616447905
+T101	her2	many genes only	negative called positive		6.734014987945557	0.6155777939620483
+T103	her2	single gene only	positive missed		6.075573921203613	0.6270919735509619
+T104	her2	many genes only	negative called positive		6.211916446685791	0.5919647884214984
+T105	her2	many genes only	negative called positive		6.21734619140625	0.6600887536094195
+T106	her2	many genes only	negative called positive	borderline HER2	6.463164329528809	0.6340893377961002
+T107	her2	many genes only	negative called positive	borderline HER2	5.913121700286865	0.6119438584793687
+T108	her2	many genes only	negative called positive		6.589850425720215	0.6281707728587385
+T110	her2	many genes only	negative called positive		6.13103723526001	0.6337693829895993
+T111	her2	many genes only	negative called positive		6.644435405731201	0.622898493481873
+T112	her2	many genes only	negative called positive		6.04198694229126	0.5719699509208878
+T113	her2	many genes only	negative called positive		5.65687370300293	0.5918117023718175
+T114	her2	many genes only	negative called positive		5.810128211975098	0.6106678432281822
+T118	her2	many genes only	negative called positive		5.839305400848389	0.5857448454671167
+T119	her2	both	negative called positive	borderline HER2	7.832544803619385	0.7441066360994436
+T122	her2	many genes only	negative called positive		5.859009265899658	0.6068244717979655
+T123	her2	many genes only	negative called positive	borderline HER2	6.126381874084473	0.6046632726227448
+T124	her2	many genes only	negative called positive		5.990762233734131	0.5823031724361427
+T125	her2	many genes only	negative called positive	borderline HER2	6.002273082733154	0.5976005286693041
+T128	her2	many genes only	negative called positive		6.1334991455078125	0.5973734619580113
+T130	her2	many genes only	negative called positive		5.820733547210693	0.5935905773676292
+T132	her2	both	negative called positive	borderline HER2	7.263775825500488	0.661338267797937
+T135	her2	many genes only	negative called positive		6.335141658782959	0.6092921679193751
+T136	her2	many genes only	negative called positive		6.015845775604248	0.580324834039288
+T138	her2	many genes only	negative called positive	borderline HER2	6.1914963722229	0.6088684195665349
+T139	her2	many genes only	negative called positive		5.357730865478516	0.5662937676508029
+T140	her2	many genes only	negative called positive		6.531484127044678	0.6393128612980403
+T141	her2	many genes only	negative called positive	borderline HER2	5.948197841644287	0.6071841815413823
+T142	her2	many genes only	negative called positive		5.725908279418945	0.5955333650084557
+T144	her2	both	negative called positive		7.3588361740112305	0.6852789692323437
+T148	her2	many genes only	negative called positive		6.037398815155029	0.6098483124419066
+T152	her2	many genes only	negative called positive		6.463900566101074	0.6306932682219843
+T153	her2	many genes only	negative called positive		6.617013454437256	0.6213427334077848
+T154	her2	many genes only	negative called positive	borderline HER2	6.504293918609619	0.6450655840578958
+T155	her2	many genes only	negative called positive	borderline HER2	5.972269535064697	0.6140804641859897
+T163	her2	many genes only	negative called positive		5.698383331298828	0.5967829443066538
+T165	her2	many genes only	negative called positive		5.6851701736450195	0.588502724439814
+T166	her2	many genes only	negative called positive		6.100207328796387	0.6087230698926521
+T170	her2	many genes only	negative called positive		5.943141460418701	0.6221339177727727
+T171	her2	many genes only	negative called positive		6.051024913787842	0.6351341692546164
+T172	her2	many genes only	negative called positive		6.6524481773376465	0.6316150543825835
+T173	her2	many genes only	negative called positive		6.369795799255371	0.6155157865393609
+T174	her2	many genes only	negative called positive		5.844007968902588	0.588978059803075
+T175	her2	both	negative called positive	borderline HER2	6.920554161071777	0.6459210084466475
+T176	her2	many genes only	negative called positive		6.740678787231445	0.6382696557756472
+T177	her2	many genes only	negative called positive		5.879010200500488	0.5950974022097641
+T178	her2	many genes only	negative called positive		6.4624247550964355	0.6136684855050857
+T182	her2	many genes only	negative called positive		6.0434956550598145	0.5813451417778244
+T183	her2	many genes only	negative called positive		6.511109828948975	0.6063019220001878
+T184	her2	many genes only	negative called positive		6.181121826171875	0.59392661082701
+T185	her2	many genes only	negative called positive		5.683439254760742	0.5954658426345681
+T186	her2	many genes only	negative called positive		5.675109386444092	0.580974517835366
+T190	her2	many genes only	negative called positive		6.134182453155518	0.6081425121498762
+T194	her2	many genes only	negative called positive		6.410133361816406	0.6182307341321088
+T195	her2	single gene only	positive missed		5.995721340179443	0.6288267913788393
+T204	her2	many genes only	negative called positive		5.488447666168213	0.5764787988061655
+T206	her2	many genes only	negative called positive		6.426731109619141	0.6281225676549231
+T207	her2	many genes only	negative called positive	borderline HER2	6.3076910972595215	0.6026336432087318
+T211	her2	many genes only	negative called positive	borderline HER2	6.322637557983398	0.5955313208010725
+T214	her2	both	negative called positive		6.989560127258301	0.6421464561597612
+T215	her2	many genes only	negative called positive	borderline HER2	6.472256183624268	0.6109911531979717
+T216	her2	many genes only	negative called positive		6.185690402984619	0.5926735129515457
+T217	her2	many genes only	negative called positive		6.405981540679932	0.6358591829932787
+T218	her2	many genes only	negative called positive		5.635218143463135	0.5795074699518727
+T219	her2	single gene only	positive missed	borderline HER2	6.561288833618164	0.6468809121271489
+T220	her2	many genes only	negative called positive		5.950963497161865	0.600427200661518
+T222	her2	many genes only	negative called positive		6.140648365020752	0.6478948070288365
+T224	her2	many genes only	negative called positive		6.493630409240723	0.6329820106050568
+T225	her2	many genes only	negative called positive		5.2602858543396	0.5786812389951492
+T227	her2	many genes only	negative called positive		6.461775302886963	0.6156761817317858
+T228	her2	both	negative called positive		6.9705963134765625	0.6294598257322854
+T231	her2	many genes only	negative called positive		6.622035026550293	0.6245742274839209
+T232	her2	many genes only	negative called positive		5.876837730407715	0.6092016129619466
+T235	her2	many genes only	negative called positive		6.444705963134766	0.6316027426291771
+T236	her2	many genes only	negative called positive		6.0694451332092285	0.6161935285333405
+T237	her2	many genes only	negative called positive		5.031056880950928	0.5830876394650182
+T238	her2	many genes only	negative called positive	borderline HER2	6.261075496673584	0.607988706822616
+T241	her2	many genes only	negative called positive		6.450479984283447	0.6172936584448949
+T242	her2	many genes only	negative called positive		6.726716995239258	0.6011382244159212
+T245	her2	many genes only	negative called positive		6.278592109680176	0.6154613682343391
+T247	her2	many genes only	negative called positive		6.123815059661865	0.5956409045125246
+T248	her2	many genes only	negative called positive		6.409099578857422	0.6100985614964805
+T251	her2	many genes only	negative called positive		6.386003494262695	0.595714980082248
+T252	her2	many genes only	negative called positive		6.274529933929443	0.6676611008395034
+T253	her2	many genes only	negative called positive		5.395684242248535	0.5744936614941164
+T255	her2	both	negative called positive	borderline HER2	7.672999858856201	0.731785631909522
+T256	her2	many genes only	negative called positive		6.394708156585693	0.6211521107217645
+T257	her2	many genes only	negative called positive		6.305829048156738	0.6074457752847539
+T258	her2	many genes only	negative called positive		6.46648645401001	0.6124699338808212
+T260	her2	many genes only	negative called positive		5.608719825744629	0.5695203922490938
+T263	her2	many genes only	negative called positive		5.365150451660156	0.578769128646044
+T264	her2	many genes only	negative called positive		5.968305587768555	0.5899101830385443
+T266	her2	many genes only	negative called positive		6.543720722198486	0.6346208261075971
+T267	her2	many genes only	negative called positive		6.166561603546143	0.5843965876238049
+T268	her2	many genes only	negative called positive		6.110784530639648	0.6163549744057442
+T269	her2	many genes only	negative called positive		5.891876697540283	0.5970925590222014
+T270	her2	many genes only	negative called positive		6.355277061462402	0.608074312113842
+T272	her2	many genes only	negative called positive		6.163301467895508	0.5954338713971911
+T273	her2	many genes only	negative called positive	borderline HER2	6.455140113830566	0.6009726495156477
+T274	her2	many genes only	negative called positive		5.734379768371582	0.5709588336903877
+T278	her2	many genes only	negative called positive		5.113155841827393	0.5686383704546542
+T280	her2	both	negative called positive		6.830722808837891	0.6068833927769348
+T282	her2	many genes only	negative called positive	borderline HER2	6.803895473480225	0.613934523160621
+T283	her2	many genes only	negative called positive	borderline HER2	6.057291030883789	0.564195401034327
+T285	her2	many genes only	negative called positive		6.2524733543396	0.6069836769722895
+T287	her2	many genes only	negative called positive	borderline HER2	6.786860466003418	0.6352501694869997
+T291	her2	many genes only	negative called positive	borderline HER2	6.630513668060303	0.6228860744860278
+T292	her2	many genes only	negative called positive		5.287121772766113	0.567592012846345
+T293	her2	many genes only	negative called positive		6.054280757904053	0.5884220363967543
+T295	her2	many genes only	negative called positive		6.803166389465332	0.690512060529037
+T296	her2	many genes only	negative called positive		6.698325157165527	0.64304286282988
+T297	her2	many genes only	negative called positive		6.074807643890381	0.6135435422792208
+T298	her2	many genes only	negative called positive		5.24953031539917	0.568038632826009
+T299	her2	many genes only	negative called positive		5.820253849029541	0.5879045071009308
+T301	her2	many genes only	negative called positive	borderline HER2	6.799373149871826	0.677661875987004
+T302	her2	many genes only	negative called positive		6.601624011993408	0.6414922416517219
+T304	her2	many genes only	negative called positive	borderline HER2	6.227001190185547	0.6057754524269642
+T306	her2	many genes only	negative called positive	borderline HER2	5.307201862335205	0.5728298028652173
+T307	her2	many genes only	negative called positive		5.7619404792785645	0.5900584710076048
+T308	her2	many genes only	negative called positive		6.153708457946777	0.6409695610369603
+T311	her2	both	negative called positive	borderline HER2	8.209485054016113	0.7101461840225982
+T314	her2	many genes only	negative called positive		6.4338459968566895	0.6167827160547491
+T316	her2	both	negative called positive		6.930091381072998	0.6352694694114429
+T317	her2	many genes only	negative called positive	borderline HER2	6.03387975692749	0.6341116471324434
+T318	her2	many genes only	negative called positive	borderline HER2	6.222180366516113	0.6390690408617012
+T319	her2	many genes only	negative called positive		6.092044353485107	0.6011043050554732
+T322	her2	many genes only	negative called positive		6.3133368492126465	0.6072981989270465
+T324	her2	many genes only	negative called positive		6.1995344161987305	0.6040727410480023
+T326	her2	many genes only	negative called positive		6.585081100463867	0.6973155654619355
+T327	her2	many genes only	negative called positive		6.301997184753418	0.5963534080586537
+T329	her2	many genes only	negative called positive		5.961709976196289	0.6149619352744584
+T332	her2	many genes only	negative called positive	borderline HER2	6.670908451080322	0.6252012697331961
+T333	her2	many genes only	negative called positive		6.5798211097717285	0.6459204577773785
+T337	her2	single gene only	positive missed	borderline HER2	6.417712211608887	0.6828048785077822
+T338	her2	both	negative called positive		6.859860420227051	0.6574577947088711
+T341	her2	both	negative called positive	borderline HER2	6.924817085266113	0.6677749817245392
+T343	her2	many genes only	negative called positive	borderline HER2	6.301024436950684	0.6172341885547146
+T344	her2	many genes only	negative called positive		6.598182201385498	0.6132861060166958
+T347	her2	single gene only	positive missed	borderline HER2	5.719289779663086	0.6206572034385255
+T351	her2	many genes only	negative called positive		5.86676549911499	0.5887508243267999
+T354	her2	both	negative called positive	borderline HER2	6.869096755981445	0.6292273143832235
+T355	her2	many genes only	negative called positive		6.209442138671875	0.6017387480898099
+T356	her2	both	negative called positive	borderline HER2	7.095627307891846	0.7113324551520952
+T357	her2	many genes only	negative called positive		6.03319787979126	0.6311464625721593
+T358	her2	many genes only	negative called positive		6.034844875335693	0.5783508628639902
+T360	her2	both	negative called positive	borderline HER2	7.685372352600098	0.6903640413935784
+T361	her2	many genes only	negative called positive		6.621706008911133	0.6235078833824549
+T363	her2	many genes only	negative called positive		5.7564873695373535	0.607143897790375
+T365	her2	both	positive missed		5.296398639678955	0.5166725521907571
+T366	her2	many genes only	negative called positive		6.0845561027526855	0.6009535994826439
+T367	her2	both	negative called positive	borderline HER2	7.488418102264404	0.71981556328163
+T370	her2	many genes only	negative called positive		6.284159183502197	0.608988317476916
+T371	her2	many genes only	negative called positive		5.48193883895874	0.581962196151501
+T372	her2	many genes only	negative called positive		6.5046257972717285	0.652213766341095
+T373	her2	many genes only	negative called positive		6.587357044219971	0.6252916492900954
+T375	her2	many genes only	negative called positive	borderline HER2	6.524953365325928	0.6310406196151308
+T378	her2	many genes only	negative called positive		5.664942741394043	0.6022351645381658
+T379	her2	many genes only	negative called positive	borderline HER2	6.355748176574707	0.6076555782002084
+T380	her2	many genes only	negative called positive	borderline HER2	6.671412467956543	0.6273502319115029
+T381	her2	many genes only	negative called positive		5.639527320861816	0.5780844987085676
+T382	her2	many genes only	negative called positive		6.568389892578125	0.6205490031805745
+T383	her2	many genes only	negative called positive		6.477445125579834	0.6388013132574045
+T386	her2	both	negative called positive	borderline HER2	6.985165119171143	0.6400547800618581
+T387	her2	many genes only	negative called positive		6.372003555297852	0.6172280859675574
+T388	her2	many genes only	negative called positive		6.52932071685791	0.617778562612493
+T390	her2	many genes only	negative called positive		5.948428630828857	0.5796684549363339
+T392	her2	many genes only	negative called positive		5.885291576385498	0.5867653546074745
+T393	her2	both	negative called positive		6.92193078994751	0.6305035663687144
+T394	her2	single gene only	positive missed		6.647244453430176	0.608208217487439
+T396	her2	both	negative called positive	borderline HER2	7.044179916381836	0.6659241445265498
+T399	her2	many genes only	negative called positive		5.64185094833374	0.5936137937944336
+T400	her2	many genes only	negative called positive		6.214056491851807	0.6311647492792817
+T402	her2	both	negative called positive		7.3239264488220215	0.6907175801656394
+T404	her2	many genes only	negative called positive		5.7725653648376465	0.5910913048781613
+T405	her2	many genes only	negative called positive	borderline HER2	6.468234539031982	0.6045033509828504

@@ -1,0 +1,23 @@
+{
+ "sklearn": "1.10.0",
+ "files": {
+  "results/model_er.joblib": "e7520dfa38c4e78863b1cb4b9f47626a86bca319cff81041079e7b4f25d78972",
+  "results/model_pr.joblib": "98c11566058f7931e24ed46a010e7f773be7cf4d27610ee06ff79edd66f0888a",
+  "results/model_her2.joblib": "55a8663d65efd7a0541b0694410b2a4f0b2c851ff22764c7d914757cda90470c",
+  "results/cutoffs.json": "f52b32426ab1e20038294e65fd8f8f4f160c150df8d5f23e61d56d8330e78c28",
+  "src/common.py": "2d247610e7e7cfc4215b9373f0ec2be7a968fb0dcccc9d7cf0539aebca2bdccf",
+  "src/score.py": "81060fd12299af239c214908af25a0cd146966294c21c374ca93f1e0118d7d63",
+  "src/s04_outside.py": "2af7523d94d13e16d49d6620dcd054498d2aaf2935b04e1776d64a8525e2a98c",
+  "results/genes_shared.txt": "1451a311ed91deab75ff4b9ad2bb47bb931212de8d653b24fe2376a321fb572b",
+  "../results/split.tsv": "053513756ee9ce580598d36c88fd28ae8d14e4c58d6d2d78630872a01b7147b9",
+  "results/samples_labels.tsv": "c89ffbac55a6a5203657f62f143dd883a2bedc8803398cd8a490c901a20d5030",
+  "results/x_tcga_train.parquet": "eda4a873bf572fe4286d9495b73e6207442010dadf8b6a138b383eb7ed9a1690",
+  "results/x_tcga_test.parquet": "c187d3a47bbff334018a8b5aae5caab78d279b8e48f9090678403835bf296a27",
+  "results/x_gse81538.parquet": "ea973bcaf7c53563b207b2c92ce8735b5ed97d3cbf1c03dd14c92a53d8f7a480",
+  "results/x_gse96058.parquet": "5cdd3b15c1284138bb2594a284e57441a2b016cde8280c368c6e2b9565255380",
+  "results/gse81538_labels.tsv": "2cdfc939ce48cfc31e2fdac5746f5ab910b609888959facad8254bf3c075d30f",
+  "results/gse96058_labels.tsv": "7e440d676859d0178fb3b4df8e6127b03b97524bd2311add823d8970d26acac0",
+  "data/GSE96058-GPL11154_series_matrix.txt.gz": "47e4e488911f688a9c9ac7a0bb1223a22259ca1dcae2a1a7501ae5b5e55794ce",
+  "data/GSE96058-GPL18573_series_matrix.txt.gz": "89e8bd7305d2700b64ed202c6beae628cad51459b79d57e374226913b0a1d711"
+ }
+}
